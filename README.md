@@ -4,6 +4,7 @@
 
 **Understand every pill, every day.**
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-cleardose--fawn.vercel.app-0f766e?style=for-the-badge&logo=vercel)](https://cleardose-fawn.vercel.app)
 [![HackTheCure](https://img.shields.io/badge/Hackathon-HackTheCure%20(Devpost)-0f766e?style=for-the-badge)](https://devpost.com/)
 [![Next.js](https://img.shields.io/badge/Next.js-16%20App%20Router-000000?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
