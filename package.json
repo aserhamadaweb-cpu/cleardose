@@ -1,6 +1,14 @@
 {
   "name": "cleardose",
-  "version": "0.1.0",
+  "version": "1.0.0",
+  "description": "Visual & Voice Prescription Decoder for elderly patients, caregivers, and non-English speakers. Built for HackTheCure (Devpost) by ASER HAMADA.",
+  "author": "ASER HAMADA",
+  "license": "MIT",
+  "homepage": "https://cleardose-fawn.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aserhamadaweb-cpu/cleardose.git"
+  },
   "private": true,
   "scripts": {
     "dev": "next dev",

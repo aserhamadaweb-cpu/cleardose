@@ -15,7 +15,18 @@
 **Powered by ASER HAMADA**  
 **Tracks:** *Healthcare Access & Equity* · *Health Education & Misinformation*
 
+### 🚀 [Try ClearDose Live → https://cleardose-fawn.vercel.app](https://cleardose-fawn.vercel.app)
+
 </div>
+
+---
+
+## 60-Second Judge Walkthrough
+
+1. Open **[cleardose-fawn.vercel.app](https://cleardose-fawn.vercel.app)** (works on desktop and mobile, no login required).
+2. Click **Sample 2: Diabetes + Interaction Warning** (real 3-bottle pharmacy photo) — watch Gemini Vision read all 3 labels and immediately surface the **Red Pharmacist Warning Banner** for **Warfarin + Ibuprofen** bleeding risk.
+3. Click **View Original Rx Label** to compare the raw clinical bottle photo against the plain-language Morning / Afternoon / Night schedule.
+4. Switch the language bar to **العربية (Arabic)** for instant RTL layout + full clinical translation, toggle **`A+` Large Text**, tap **Read Schedule Aloud** (`Slow 0.8×`), and click **Print Fridge Card** to preview the single-page 7-day refrigerator sheet.
 
 ---
 
@@ -111,6 +122,12 @@ flowchart LR
 - **Voice Synthesis:** Browser Web Speech API (`window.speechSynthesis`) with chunked playback & `voiceschanged` pre-warming
 
 ---
+
+## Live Deployment
+
+- **Live Production App:** [https://cleardose-fawn.vercel.app](https://cleardose-fawn.vercel.app)
+- **Source Code:** [https://github.com/aserhamadaweb-cpu/cleardose](https://github.com/aserhamadaweb-cpu/cleardose)
+- **Hosting:** Vercel (Next.js 16 Turbopack, Edge CDN immutable caching for sample photos, strict security headers, and `GEMINI_API_KEY` stored as a hidden server-side Secret).
 
 ## Running Locally
 
