@@ -1,5 +1,7 @@
 import { NextResponse } from "next/server";
 import { GoogleGenAI } from "@google/genai";
+
+export const maxDuration = 30;
 import {
   buildDynamicClinicalContext,
   mergeLocalClinicalSafetyChecks,
